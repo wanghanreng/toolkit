@@ -1,0 +1,31 @@
+{
+  "name": "@whr_harmony_study/toolkit_core",
+  "version": "1.0.0",
+  "description": "日期处理工具",
+  "main": "Index.ets",
+  "author": "whr",
+  "license": "Apache-2.0",
+  "keywords": [
+    "harmonyos",
+    "utility",
+    "tools"
+  ],
+  "repository": "https://github.com/wanghanreng/Harmony_template.git",
+  "homepage": "https://github.com/wanghanreng/Harmony_template",
+  "bugs": {
+    "url": "https://github.com/wanghanreng/Harmony_template/issues",
+    "email": "your_email@example.com"
+  },
+  "engines": {
+    "harmonyos": ">=5.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "files": [
+    "Index.ets",
+    "src/**/*",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ]
+}
